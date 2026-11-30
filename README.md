@@ -1,15 +1,15 @@
-# Valery Zinchenko · Full-Stack Systems Engineer
+# Valery Zinchenko · Senior Frontend Engineer (React & TypeScript)
 
-**I design, build and run production systems end to end: React frontends, TypeScript/Rust/Python backends, PostgreSQL, Linux servers, and the CI/CD that ships them.**
+**I design frontend architecture for React and TypeScript products: admin panels, editors, desktop apps and the shared libraries behind them.**
 
-10+ years of building for the web, 7+ of them in React and TypeScript. I've led frontend architecture as a Tech Lead, written a UI framework, and debugged the production incidents that come with real users.
+7+ years of production React and TypeScript. As a lead developer I've designed and shipped products with several apps for US clients. I go deep on the platform: two years building a reactive rendering library, and 10+ npm packages. I also own the APIs and infrastructure behind my frontends, so features ship end to end.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-framemuse-0A66C2?logo=linkedin&style=flat-square)](https://linkedin.com/in/framemuse)
 [![Telegram](https://img.shields.io/badge/Telegram-FrameMuse-26A5E4?logo=telegram&style=flat-square)](https://t.me/FrameMuse)
 [![Stack Overflow](https://img.shields.io/badge/Stack%20Overflow-FrameMuse-F58025?logo=stackoverflow&style=flat-square)](https://stackoverflow.com/users/12468111/framemuse)
 
-> **Open to work:** senior / lead frontend or full-stack roles, and contract work like architecture reviews, API layer design,
-> performance work and infrastructure setup. The fastest way to reach me is [Telegram](https://t.me/FrameMuse).
+> **Open to work:** senior / lead frontend roles (React, TypeScript), remote or with relocation, and contract work on
+> frontend performance and architecture. The fastest way to reach me is [Telegram](https://t.me/FrameMuse).
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&style=flat-square)
@@ -56,7 +56,7 @@ Short write-ups of real incidents and the decisions behind them:
 <details>
 <summary><b>Details by area</b></summary>
 
-**Frontend:** React and TypeScript (7+ years), Redux / Zustand / signals, SSR, component libraries, Canvas 2D, Three.js / WebGL. Author of the [No-Framework Principle](blogs/no-framework-principal.md) and the [Denshya](https://github.com/denshya) libraries. Custom TypeScript tooling (ts-patch, ESLint, TSServer and Vite plugins).
+**Frontend:** React and TypeScript (7+ years), Redux / Zustand / signals, SSR, component libraries, Canvas 2D, Three.js / WebGL. Custom TypeScript tooling (ts-patch, ESLint, TSServer and Vite plugins).
 
 **Backend:** TypeScript (NestJS, Express, Next.js, Payload CMS); Rust (Axum, SQLx, JWT, WebSocket) for high-throughput auth and API services; Python (FastAPI, Django, Flask, Frappe/ERPNext). Go, Java and C# when a project needs them.
 
@@ -114,7 +114,6 @@ Links go to public repositories. 🔒 marks client or private work: I can walk y
 | 🔒 creaty | Content creation platform | Django, PostgreSQL, Redis, Celery, nginx, Cal.com · [frontend](https://github.com/FrameMuse/creaty-frontend) |
 | 🔒 pinely.eu | Company CMS site | Next.js 15, Payload CMS, MongoDB, S3 with OIDC |
 | 🔒 plapi | NestJS backend | TypeORM, Swagger, S3, PM2 |
-| 🔒 solana-dex-trading-bot | DEX trading strategies | TypeScript/Bun + Python (IPC), Solana SDK, gRPC, Jito |
 | 🔒 Stream menu ecosystem | Figma plugin, admin panel and menu app ([retrospective](blogs/project-1-year.md)) | React, Figma API |
 | 🔒 erpnext-optora | ERPNext customizations | Python, Frappe |
 | 🔒 feature.fm | Feature management | Cloudflare Workers |
@@ -138,23 +137,8 @@ Links go to public repositories. 🔒 marks client or private work: I can walk y
 
 </details>
 
-<details>
-<summary><b>Archive (early work, 2015–2021)</b></summary>
-
-Archived repositories from when I was starting out: CS:GO / Standoff sites, landing pages and early React apps. For example
-[Case-Simulator-React](https://github.com/FrameMuse/Case-Simulator-React),
-[StandoffSpin](https://github.com/FrameMuse/StandoffSpin),
-[algo-academy](https://github.com/FrameMuse/algo-academy),
-[corpachat-frontend](https://github.com/FrameMuse/corpachat-frontend),
-[articulum-frontend](https://github.com/FrameMuse/articulum-frontend),
-[AtomSMM-frontend](https://github.com/FrameMuse/AtomSMM-frontend),
-[FrameMuse-Galaxy](https://github.com/FrameMuse/FrameMuse-Galaxy).
-I started with *HTML & CSS for Dummies* at 11 and kept going.
-
-</details>
-
 ## More about me
 
-- [Bio](bio.md): from PHP at 11 to Rust microservices, plus percussion, skateboarding and four languages
+- [Bio](bio.md): from PHP at 11 to Rust microservices, plus percussion and four languages
 - [Resume](Resume.md): work history in full
 - [Easy Linux](easy-linux/): my scripts for setting up a desktop or server

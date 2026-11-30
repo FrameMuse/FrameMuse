@@ -1,125 +1,79 @@
-# **Valery Zinchenko**
+# Valery Zinchenko
 
-**Senior Web Developer & Software Engineer**
+**Senior Frontend Engineer · React & TypeScript**
 
-📍 Podgorica, Montenegro
+📍 Podgorica, Montenegro · Open to remote (EU / US time zones) and relocation
+📧 [valerii.zinchenko.work@gmail.com](mailto:valerii.zinchenko.work@gmail.com) · 📞 +382 67 248 468
+🔗 [GitHub](https://github.com/framemuse) · [LinkedIn](https://linkedin.com/in/framemuse) · [Telegram](https://t.me/FrameMuse)
 
-📧 [minicablestone@gmail.com](mailto:minicablestone@gmail.com)
+## Summary
 
-📞 \+382 67 248 468
+Senior frontend engineer with 7+ years of production React and TypeScript. I design frontend architecture for products with several apps: admin panels, editors, desktop clients and the shared libraries that tie them together. I go deep on the platform: I spent two years building a reactive rendering library and I maintain 10+ npm packages. I also own the APIs and infrastructure behind my frontends, so I ship features end to end and keep them running in production.
 
-🔗 [GitHub](https://github.com/framemuse) | [LinkedIn](http://linkedin.com/in/framemuse) | [StackOverflow](https://stackoverflow.com/users/12468111/framemuse) | [CodeWars](https://www.codewars.com/users/FrameMuse)
+## Experience
 
-## **Professional Summary**
+### Pinely International · Podgorica / Prague · Jul 2023 – Jun 2026
+**Lead Web Developer** (Jan 2026 – Jun 2026) · **Senior Developer** (Nov 2024 – Dec 2025) · **Web Developer** (Jul 2023 – Oct 2024)
 
-Results-oriented Software Engineer with over a decade of experience building modular, scalable, and high-performance web applications. Specializing in the React and TypeScript ecosystem, I have spent the last several years architecting complex frontend systems, robust backend integrations, and custom developer tools. I bridge the gap between technical execution and aesthetic precision, leveraging extensive UI/UX analysis to ensure features are functional, intuitive, and beautiful.
+Promoted twice in three years, from Web Developer to Lead.
 
-Passionate about open-source, self-hosted services, and sustainable development, I actively track TC39 proposals to align my practices with future language standards. I am a versatile technologist who thrives on solving architectural challenges—from backend data funneling to custom design-to-code automation. Beyond engineering, I apply the discipline and creativity learned from playing musical instruments (percussion, piano, guitar) and skateboarding to my focused, responsible approach to programming.
+- **Led the frontend architecture** of a product ecosystem built from scratch for US clients: a React admin panel, a design editor (Figma plugin), an Electron desktop app, and **two shared npm libraries** used by all of them.
+- **Moved a legacy editor to a pluggable widget architecture** in phases. New widgets shipped without breaking existing customers' content.
+- **Audited two client codebases**, wrote up 100+ issues as a prioritized plan, and fixed the slowest user flows.
+- **Built the company website** with Next.js 15 (SSR) and Payload CMS.
+- **Set the team's frontend standards:** mentored developers, ran code review, and set up reusable GitHub Actions pipelines for every frontend deploy.
+- Also built the backend for these products: a real-time NestJS/WebSocket API and a webhook integration layer (see *Beyond the frontend*).
 
-## **Work Experience**
+### Andromeda Web Solutions · Remote · Sep 2022 – Jul 2023
+**Frontend Developer**
 
-### **Pinely International | *Podgorica / Prague***
+- Sole developer of a production React + TypeScript + Redux app, from architecture through deployment.
+- Built pixel-accurate responsive UI from Figma in plain CSS, with no CSS framework.
+- Tracked down production issues with targeted client-side logging and fixed them.
 
-**Senior Tech Lead** *(Dec 2024 – Present)*
+### CodePandora · Remote · Nov 2021 – Sep 2022
+**Full-Stack Developer** (frontend lead)
 
-* Architected a custom JavaScript framework from the ground up over two years, analyzing industry-leading frameworks to implement optimized rendering and state management patterns.  
-* Engineered a suite of high-performance, lightweight libraries designed for extreme efficiency, achieving sub-one-second build times to maximize developer productivity.  
-* Applied advanced compiler and reactivity principles to minimize runtime overhead, focusing on modularity and tree-shaking capabilities within a custom ecosystem.  
-* Streamlined CI/CD and build workflows by optimizing internal toolchains, significantly reducing dependency bloat and cold-start compilation times.  
-* Researched and benchmarked virtual DOM and fine-grained reactivity models to implement the most efficient synchronization strategies.
+- Led development of two products, owning the frontend: a mentor-matching platform and a travel search and blogging platform (React, TypeScript, Redux).
 
-**Senior Web Developer** *(Sep 2025 – Dec 2025\)*
+### Siemens · Dec 2019 – Nov 2021
+**Web Developer**
 
-* Proposed and executed a phased migration to a pluggable widget framework with milestones to minimize disruption while enabling future extensibility.  
-* Developed a modular editor and flexible data model to support new and legacy widgets, enabling incremental feature rollouts and measurable stability improvements.  
-* Designed modular front-end components to integrate legacy widgets and new modules, reducing integration friction.  
-* Implemented automated build and deployment pipelines for web assets, shortening release cycles.  
-* Mentored junior developers on scalable UI architecture and best practices, improving team code review quality and delivery capacity.
+- Built and refactored a dashboard with infinite scroll and remote service controls.
+- Mentored teammates and shortened onboarding for new developers.
 
-**Senior Web Developer** *(Nov 2024 – Nov 2025\)*
+### Freelance · Remote · Mar 2017 – Dec 2019
+**Full-Stack Developer**
 
-* Led development of a new company website, improving UX and raising user engagement with measurable results.  
-* Architected scalable front-end components and integrated APIs to improve load handling and accelerate feature delivery.  
-* Setup cloud infrastructure (AWS) from scratch, ensuring rapid resource response times.  
-* Managed internal projects to streamline processes, producing measurable efficiency gains across teams.
+- Built React and TypeScript apps for content creators, and moved legacy jQuery/PHP projects to modern frontend stacks.
+- Designed REST API contracts together with backend teams.
 
-**Android Developer** *(Aug 2025 – Sep 2025\)*
+## Frontend R&D and open source
 
-* Developed Android features in Java for a confidential experimental project, delivering measurable prototype functionality within one month.
+- **[Tama](https://github.com/pinely-international/tama)** *(2 years of R&D)*: reactive JSX rendering without a root, usable across frameworks. I designed the rendering model, list reconciliation and disposal.
+- **[@denshya/reactive](https://github.com/denshya/reactive)**: a signals-based state engine with fine-grained updates and derived values.
+- **[node-group](https://www.npmjs.com/package/node-group)**: a persistent DOM node range that is invisible to CSS, built without patching the DOM.
+- **[react-modal-global](https://www.npmjs.com/package/react-modal-global)** and **[react-i18n-editor](https://www.npmjs.com/package/react-i18n-editor)**: maintained React libraries published on npm.
+- **Writing:** articles on React internals, SSR and hydration, JavaScript performance, and API client architecture. I follow TC39 proposals and take part in the discussions.
 
-**Senior Web Developer Consultant** *(Aug 2025 – Sep 2025\)*
+## Beyond the frontend
 
-* Audited code quality across two client projects, documenting 100+ issues and summarizing findings with charts for remediation planning.  
-* Refactored legacy front-end into modular components to accelerate feature integration and simplify developer onboarding.  
-* Profiled primary user flows, identified performance bottlenecks, and applied targeted optimizations that improved responsiveness.
+My full-stack work, which means I can own a feature from the UI down to the database:
 
-**Full Stack Web Developer** *(Jul 2023 – Feb 2025\)*
+- **Integration layer:** a NestJS service that brings **20 external webhook sources** into one internal contract. It ran in production for years with no data-integrity bugs.
+- **Production incident:** found a RabbitMQ connection leak that got the webhook server OOM-killed **every 2–3 hours**. I fixed it with guaranteed cleanup, graceful shutdown and memory alerts, and wrote the post-mortem.
+- **Query performance, 8 s → 80 ms:** found a sequential scan in a 5-table join with `EXPLAIN` and fixed it with a composite index. I've also designed PostgreSQL schemas for tables of 50M rows.
+- **Infrastructure:** set up Pinely's AWS from scratch (S3 with OIDC, Lambda, Amplify). Stopped a brute-force attack on a server with fail2ban and SSH keys only, with no breach.
+- **Current contract work (Jul 2026 – present):** full-stack and backend engineering on a marketplace for in-game digital items and on a real-time prediction market platform.
 
-* Delivered full-stack contributions using NestJS, MongoDB, and Electron, evolving from a frontend focus to driving critical backend system design.  
-* Engineered a high-reliability backend "funnel" for webhooks that normalized disparate API data into a standardized format, maintaining a zero-bug record in production for years.  
-* Architected and launched three standalone applications end-to-end, including the development of shared dependency libraries.  
-* Designed and implemented a custom Figma plugin that automated page reconstruction from design JSON, significantly bridging the gap between UI design and frontend execution.  
-* Championed code quality and modularity by leading technical presentations and establishing "code ownership" practices.
+## Skills
 
-### **Andromeda Web Solutions & Services | *Remote***
+- **Frontend:** React, TypeScript, Next.js, SSR and hydration, Redux Toolkit, Zustand, signals, Vite, Figma-to-code, CSS without frameworks, accessibility, performance profiling, Electron, Figma plugins, Canvas 2D, Three.js
+- **Frontend tooling:** Vite and ESLint plugins, TypeScript compiler plugins, npm library publishing, GitHub Actions
+- **Also:** Node.js, NestJS, PostgreSQL, WebSocket, Redis, AWS, Docker, Rust (Axum)
 
-**Front End Web Developer** *(Sep 2022 – Jan 2023\)*
+## Education and languages
 
-* Architected and delivered a production-ready React application as a solo developer from initial system design to deployment.  
-* Engineered a scalable frontend architecture using TypeScript and Redux, implementing industry best practices for state management.  
-* Developed a reusable React project template (open-sourced) to standardize workflows and accelerate project scaffolding.  
-* Executed precise UI/UX implementations by translating Figma designs into high-fidelity, responsive components without external CSS frameworks.  
-* Diagnosed production issues via targeted logging and root-cause analysis, restoring stability and minimizing client impact.
-
-### **CodePandora**
-
-**Full Stack Web Developer** *(Nov 2021 – Jul 2022\)*
-
-* Led development of two web services, including a mentor-matching platform and a travel search/blogging platform, delivering features on schedule and improving user metrics.  
-* Architected and deployed React-based applications using TypeScript, utilizing hook-driven architecture and Redux for complex state management.  
-* Developed high-fidelity user interfaces from Figma designs using HTML5, CSS3, and SCSS.  
-* Managed the full deployment lifecycle for development and testing environments using Heroku.
-
-### **Independent Contractor / P2P**
-
-**Full Stack Web Developer** *(Sep 2017 – Apr 2022\)*
-
-* Developed full-stack React and TypeScript applications for content creators, delivering measurable improvements in development speed and stability.  
-* Refined legacy systems by transitioning projects from jQuery and PHP to modern TypeScript and React stacks.  
-* Translated complex Figma and Photoshop designs into responsive, production-ready websites using HTML5, CSS3, and SASS.  
-* Collaborated directly with backend engineers to co-design RESTful APIs, ensuring seamless data integration and performance.
-
-## **Technical Skills**
-
-* **Languages:** JavaScript, TypeScript, Python, C\#, Java, PHP, HTML5, CSS3, SCSS/SASS, Rust (Beginner).  
-* **Frameworks & Libraries:** React, Next.js, NestJS, Node.js, Redux, Three.js.  
-* **Tools & Platforms:** Git, GitHub, Docker, AWS, Azure, Figma, Vite.  
-* **Concepts & Methodologies:** UI/UX Design, Architecture, AI Prompting, CI/CD, Agile/Scrum, SEO, RESTful APIs, Web Accessibility, Unit Testing, Responsive Web Design.
-
-## **Open Source & Publications**
-
-* **React Modal Global** (npm): A library designed to help developers reach their goals faster.  
-* **React Localization Editor** (npm): Developer-oriented localization editor directly on your website with built-in i18next support.  
-* **Mixedin** (npm): Class Mixin in TypeScript (Multiple Inheritance).  
-* **Node Group** (npm): Live virtual parent for nodes; transparent group of nodes with no DOM patching.  
-* **SVG BBox Polyfill** (npm): Polyfill for SVG elements in environments where getBBox is not available.  
-* **Figma Plugin \- Menus Manager:** Digital Menu manager for populating menu items reflecting POS updates and exporting designs for display monitors.  
-* **Technical Writing:** Frequent contributor on Dev.to, covering topics such as React architecture (e.g., *Reduce your useEffect influence*, *No-Framework Principle in Frontend*), ChatGPT optimization, and the List Reconciling Problem.
-
-## **Education**
-
-* **Bachelor of Technology, Computer Software Engineering** *University of Pardubice* (Sep 2022 – Present, Unfinished due to Russian Invasion)  
-* **Instrumental Performance (College Degree \- Percussion)** *Volgograd Conservatory P.A. Serebryakova* (Sep 2022 – May 2026\)  
-* **Language Studies:** Japanese Language School (2022), Czech Language School (2020–2021), English Language Studies (2018–2020).
-
-## **Languages**
-
-* **Russian:** Native / Fluent  
-* **English:** Highly Proficient / Fluent (Level B2 certified)  
-* **Czech:** Proficient / Intermediate  
-* **Japanese:** Novice / Beginner (Level A1 certified)  
-* **Serbian:** Novice
-
-## **Hobbies & Interests**
-
-Percussion, piano, guitar, music composing, skateboarding, coffee making, sports, hardcore & competitive PC gaming, exploring game development (Unity, Godot, ThreeJS).
+- **Bachelor of Technology, Computer Software Engineering**, University of Pardubice, Czech Republic (2019 – 2022)
+- **Conservatory degree in Percussion**, Volgograd Conservatory (2026)
+- **Languages:** English (B2 certified, my daily working language), Russian (native), Czech (intermediate), Serbian (basic)
