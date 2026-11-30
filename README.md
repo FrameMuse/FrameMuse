@@ -1,4 +1,4 @@
-# Valery Zinchenko · Senior Frontend Engineer · AI Code Remedy
+# Senior Frontend Engineer · AI Code Remedy
 
 **I build frontends across design, UX, DX and web standards, and I fix AI-generated code so it holds up in production.**
 
