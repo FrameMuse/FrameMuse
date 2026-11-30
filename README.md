@@ -1,15 +1,15 @@
-# Valery Zinchenko · Senior Frontend Engineer (React & TypeScript)
+# Valery Zinchenko · Senior Frontend Engineer · AI Code Remedy
 
-**I design frontend architecture for React and TypeScript products: admin panels, editors, desktop apps and the shared libraries behind them.**
+**I build frontends across design, UX, DX and web standards, and I fix AI-generated code so it holds up in production.**
 
-7+ years of production React and TypeScript. As a lead developer I've designed and shipped products with several apps for US clients. I go deep on the platform: two years building a reactive rendering library, and 10+ npm packages. I also own the APIs and infrastructure behind my frontends, so features ship end to end.
+7+ years of production React and TypeScript. As a lead developer I've designed and shipped products with several apps for US clients. I care about the whole frontend environment: how the design turns into code, how the interface feels to users, how the codebase feels to the developers working in it, and how it all fits the web platform. I go deep on that platform: two years building a reactive rendering library, and 10+ npm packages. I also own the APIs and infrastructure behind my frontends, so features ship end to end.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-framemuse-0A66C2?logo=linkedin&style=flat-square)](https://linkedin.com/in/framemuse)
 [![Telegram](https://img.shields.io/badge/Telegram-FrameMuse-26A5E4?logo=telegram&style=flat-square)](https://t.me/FrameMuse)
 [![Stack Overflow](https://img.shields.io/badge/Stack%20Overflow-FrameMuse-F58025?logo=stackoverflow&style=flat-square)](https://stackoverflow.com/users/12468111/framemuse)
 
-> **Open to work:** senior / lead frontend roles (React, TypeScript), remote or with relocation, and contract work on
-> frontend performance and architecture. The fastest way to reach me is [Telegram](https://t.me/FrameMuse).
+> **Open to work:** senior / lead frontend roles (React, TypeScript), remote or with relocation, and contract work:
+> AI Code Remedy, frontend performance and architecture. The fastest way to reach me is [Telegram](https://t.me/FrameMuse).
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&style=flat-square)
@@ -21,6 +21,17 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat-square)
 ![NGINX](https://img.shields.io/badge/NGINX-009639?logo=nginx&logoColor=white&style=flat-square)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&style=flat-square)
+
+## AI Code Remedy
+
+AI tools produce a working demo fast. The problems come later: slow pages, broken edge cases, inaccessible UI, duplicated logic, and code nobody on the team wants to touch. I fix that:
+
+- **Audit.** I read the codebase and list the issues by impact. I've done this for client codebases before, writing up 100+ issues as a prioritized plan.
+- **Fix what users feel first.** Slow flows, layout bugs, accessibility, and states the generated code never handled.
+- **Restructure without stopping work.** I give the code clear boundaries and shared components, in phases, so the product keeps shipping.
+- **Leave the team faster.** Conventions, linting and CI, so the next round of AI-written code lands cleanly.
+
+I use AI agents daily myself: [how I steer them as a senior developer](blogs/ai-guidance.md).
 
 ## ✍️ Writing
 

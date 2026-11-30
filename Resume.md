@@ -8,7 +8,16 @@
 
 ## Summary
 
-Senior frontend engineer with 7+ years of production React and TypeScript. I design frontend architecture for products with several apps: admin panels, editors, desktop clients and the shared libraries that tie them together. I go deep on the platform: I spent two years building a reactive rendering library and I maintain 10+ npm packages. I also own the APIs and infrastructure behind my frontends, so I ship features end to end and keep them running in production.
+Senior frontend engineer with 7+ years of production React and TypeScript. I work across the whole frontend environment:
+
+- **Design:** Figma to pixel-accurate code, design systems and UI kits.
+- **UX:** performance, accessibility, and interfaces that behave correctly in edge cases.
+- **DX:** shared libraries, tooling and conventions that keep a team fast.
+- **Web standards:** the DOM, rendering, SSR, and TC39 proposals.
+
+I spent two years building a reactive rendering library, and I maintain 10+ npm packages. I also own the APIs and infrastructure behind my frontends, so I ship features end to end.
+
+**AI Code Remedy:** I take frontends written with AI tools and make them production-ready. I find what's broken, fix performance, accessibility and standards issues, and restructure the code so a team can maintain it. I don't do big-bang rewrites.
 
 ## Experience
 
@@ -68,8 +77,12 @@ My full-stack work, which means I can own a feature from the UI down to the data
 
 ## Skills
 
-- **Frontend:** React, TypeScript, Next.js, SSR and hydration, Redux Toolkit, Zustand, signals, Vite, Figma-to-code, CSS without frameworks, accessibility, performance profiling, Electron, Figma plugins, Canvas 2D, Three.js
-- **Frontend tooling:** Vite and ESLint plugins, TypeScript compiler plugins, npm library publishing, GitHub Actions
+- **Core:** React, TypeScript, Next.js, Redux Toolkit, Zustand, signals, Vite, Electron
+- **Design and UI:** Figma-to-code, responsive CSS without frameworks, design systems and UI kits, Figma plugins, Canvas 2D, Three.js
+- **UX:** performance profiling, SSR and hydration, accessibility, error and loading states
+- **DX:** shared npm libraries, TypeScript compiler / ESLint / Vite plugins, project templates and folder conventions, CI with GitHub Actions
+- **Web standards:** DOM APIs, rendering and reconciliation, TC39 proposals
+- **AI-assisted development:** agent workflows, reviewing and fixing generated code
 - **Also:** Node.js, NestJS, PostgreSQL, WebSocket, Redis, AWS, Docker, Rust (Axum)
 
 ## Education and languages
